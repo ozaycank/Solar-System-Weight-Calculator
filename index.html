@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Solar System Weight Calculator</title>
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Calculate your weight on another planet</h1>
+            <div class="controls">
+                <input type="number" id="mass" placeholder="Mass in Kilogram" />
+
+                <select id="planet-select">
+                    <option value="none">-- Select Planet --</option>
+                </select>
+
+                <button id="calculate-btn">Calculate weight</button>
+            </div>
+        </header>
+
+        <main>
+            <div class="flex-container">
+                <div class="flex-item image-container">
+                    <img src="./images/earth.png" id="planet-image" class="planet-image" alt="Planet" />
+                </div>
+
+                <div id="description" class="flex-item description">
+                    <p class="placeholder-text">Mass and planet are required to calculate weight.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="./scripts.js"></script>
+</body>
+
+</html>

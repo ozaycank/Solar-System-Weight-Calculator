@@ -1,0 +1,135 @@
+body {
+    background-image: url('./images/galaxy.gif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    /* Kaydırmada arkaplan sabit kalır */
+    font-family: 'Montserrat', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: white;
+}
+
+.app-container {
+    background-color: rgba(25, 25, 25, 0.85);
+    /* Arka planı hafif karartıp okunabilirliği artırır */
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    max-width: 800px;
+    width: 90%;
+}
+
+header h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+input,
+select,
+button {
+    padding: 12px 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 5px;
+    font-family: inherit;
+}
+
+button {
+    background-color: #e74c3c;
+    /* Güzel bir kırmızı tonu */
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #c0392b;
+}
+
+.flex-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.planet-image {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    animation: float 6s ease-in-out infinite;
+    /* Hafif süzülme efekti */
+}
+
+.description {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.placeholder-text {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.error {
+    background-color: rgba(231, 76, 60, 0.8);
+    padding: 15px;
+    border-radius: 8px;
+}
+
+/* Sonuç Kartı Tasarımı */
+.result-box p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.weight-circle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 150px;
+    height: 150px;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    border: 2px solid #fff;
+}
+
+/* Gezegene süzülme efekti katmak için küçük bir keyframe animasyonu */
+@keyframes float {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+}
